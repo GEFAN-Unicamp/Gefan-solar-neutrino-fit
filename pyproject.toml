@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gefan-solar-neutrino-fit"
+version = "0.1.0"
+description = "Solar-neutrino detector calculations and solar-experiment fitting in Python."
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+dependencies = [
+  "numpy",
+  "scipy",
+]
+
+authors = [
+  { name = "Macello Jales" },
+  { name = "Pedro Cunha de Holanda" },
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "License :: OSI Approved :: BSD License",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest",
+]
+
+[project.scripts]
+solar-neutrino = "solar_neutrino.cli:main"
+solar-neutrino-point = "solar_neutrino.cli_point:main"
+solar-neutrino-scan = "solar_neutrino.cli_scan:main"
+solar-neutrino-fit = "solar_neutrino.cli_fit:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

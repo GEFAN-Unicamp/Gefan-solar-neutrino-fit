@@ -1,0 +1,5 @@
+[console_scripts]
+solar-neutrino = solar_neutrino.cli:main
+solar-neutrino-fit = solar_neutrino.cli_fit:main
+solar-neutrino-point = solar_neutrino.cli_point:main
+solar-neutrino-scan = solar_neutrino.cli_scan:main

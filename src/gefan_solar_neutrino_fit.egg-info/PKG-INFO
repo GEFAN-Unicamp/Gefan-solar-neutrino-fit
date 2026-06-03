@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: gefan-solar-neutrino-fit
+Version: 0.1.0
+Summary: Solar-neutrino detector calculations and solar-experiment fitting in Python.
+Author: Macello Jales, Pedro Cunha de Holanda
+License: BSD-3-Clause
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3 :: Only
+Classifier: License :: OSI Approved :: BSD License
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Physics
+Requires-Python: >=3.10
+License-File: LICENSE
+Requires-Dist: numpy
+Requires-Dist: scipy
+Provides-Extra: test
+Requires-Dist: pytest; extra == "test"
+Dynamic: license-file
