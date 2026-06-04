@@ -261,5 +261,6 @@ for numerical caveats and equivalence notes.
 ## Documentation
 
 - `docs/usage.md`: CLI and Python API guide.
+- `docs/components.md`: fit component and preset guide.
 - `docs/examples.md`: command-line and Python example guide.
 - `docs/caveats.md`: numerical caveats and equivalence notes.
